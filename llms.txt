@@ -19,7 +19,7 @@
 - `https://github.com/NullAITech/zothos-lite` — ZothOS-Lite v1.2 Amnesic Live USB/ISO OS (`#F7F7F4` / `#000000` Tails-style Monotone) supporting 56 curated models across 8 providers, `toram` RAM-only option, universal x86_64, interactive onboarding wizard, ZothNet P2P mesh, and external USB/cloud drive persistence.
 - `https://github.com/NullAITech/chain-of-thoughts` — Chain of Thoughts (`zoth-cot`) 6-phase dialectical reasoning CLI & MCP server.
 - `https://github.com/1nc0gn30/hermes-zoth` — Hermes-Zoth multi-agent orchestrator & plugin for Nous Hermes Agent.
-- `https://github.com/1nc0gn30/zoth-ascii-magic` — Sub-pixel Unicode U+2800 Braille, Ordered Bayer 4×4/8×8 dither, and Sobel edge-aware TrueColor ASCII shader engine.
+- `https://github.com/NullAITech/zoth-ascii-magic` — Sub-pixel Unicode U+2800 Braille, Ordered Bayer 4×4/8×8 dither, and Sobel edge-aware TrueColor ASCII shader engine.
 
 ## Open-Access & Optional Support
 Every tool, repository, and Linux image is 100% free and open-access with zero paywalls and zero telemetry.
