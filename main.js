@@ -965,7 +965,7 @@
     });
   }
 
-  // ---- 7. Digestible 8-Tool Picker (Funneling to 1nc0gn30.si & zoth.nullai.tech) ----
+  // ---- 7. Digestible 8-Tool Picker (Funneling to 1nc0gn30.si & zoth.tech) ----
   const TOOLS_BY_CAT = {
     popular: [
       ['Zoth ASCII Magic', 'image / video → braille & ascii', 'Convert images, video, or 3D models into sub-pixel Unicode Braille and 24-bit ANSI/HTML/SVG.', 'zoth-ascii-magic', 'zoth-ascii-magic'],
@@ -1023,7 +1023,47 @@
   function renderTools(cat) {
     if (!toolGrid) return;
     const list = TOOLS_BY_CAT[cat] || TOOLS_BY_CAT.popular;
-    toolGrid.innerHTML = list.map(([name, tag, desc, id, repo]) => `
+    const NULLAI_TOOL_REPOS = new Set([
+    'aeo-graph-engine',
+    'agent-budget-sentinel',
+    'agent-capsule-jail',
+    'agent-egress-sentinel',
+    'agent-flight-recorder',
+    'agent-gods-eye',
+    'agent-mock-twin',
+    'agent-policy-auditor',
+    'agent-prompt-firewall',
+    'audiocipher-stego-engine',
+    'badge3d-coin-generator',
+    'cron-rhythm-studio',
+    'cwv-speed-engine',
+    'cyber-turtle-studio',
+    'datamosh-glitch-studio',
+    'deepsearch-research-agent',
+    'digital-asset-forge',
+    'envguard-secrets-vault',
+    'jwt-inspector-guard',
+    'mcp-lens',
+    'nexus-3d-scene-studio',
+    'osint-scout-skill',
+    'payload-entropy-studio',
+    'polyglot-framework-exporter',
+    'promptmaster-studio',
+    'pwa-manifest-builder',
+    'reality-shader-forge',
+    'regex-droid-builder',
+    'robots-txt-auditor',
+    'schema-illustrator-studio',
+    'subsweep-lead-scanner',
+    'ufo-sacred-geometry',
+    'vector-search-engine',
+    'vision-gesture-control',
+    'web-security-guard',
+    'webmcp-protocol-inspector',
+    'yara-sigma-forge',
+    'zoth-webgen'
+  ]);
+  toolGrid.innerHTML = list.map(([name, tag, desc, id, repo]) => `
       <article class="tool-item">
         <div>
           <div class="tool-top">
@@ -1033,8 +1073,8 @@
           <p>${desc}</p>
         </div>
         <div class="tool-foot">
-          <a href="https://zoth.nullai.tech/tools/${id}">launch tool →</a>
-          <a class="repo-link" href="https://github.com/1nc0gn30/${repo}">github ↗</a>
+          <a href="https://zoth.tech/tools/${id}">launch tool →</a>
+          <a class="repo-link" href="https://github.com/${NULLAI_TOOL_REPOS.has(repo) ? 'NullAITech' : '1nc0gn30'}/${repo}">github ↗</a>
         </div>
       </article>
     `).join('');
@@ -1125,11 +1165,11 @@
       return 'usage: loop <auto|spin|action>';
     },
     si: () => '1nc0gn30.si → https://1nc0gn30.si (full tools & resources hub)',
-    zoth: () => 'zoth studio v2: 83 free tools (56 in-browser, 27 cli/daemon, 82 public github repos) → https://zoth.nullai.tech',
-    zothos: () => 'zothos v3.4.0: sovereign ai linux workstation · debian 13 kde plasma 6 · 23 daemons · 83 cli tools · agent bridge (:8102) · neuro-memory (:8094) → https://zothos.nullai.tech',
-    lite: () => 'zothos-lite v1.2: amnesic monotone (#F7F7F4/#000000) live usb/iso os · 56 curated models · 8 providers · toram · universal x86_64 → https://zothos-lite.nullai.tech',
+    zoth: () => 'zoth studio v2: 83 free tools (56 in-browser, 27 cli/daemon, 82 public github repos) → https://zoth.tech',
+    zothos: () => 'zothos v3.4.0: sovereign ai linux workstation · debian 13 kde plasma 6 · 23 daemons · 83 cli tools · agent bridge (:8102) · neuro-memory (:8094) → https://zoth.tech/os',
+    lite: () => 'zothos-lite v1.2: amnesic monotone (#F7F7F4/#000000) live usb/iso os · 56 curated models · 8 providers · toram · universal x86_64 → https://zoth.tech/lite',
     civ: () => 'zoth civilization v3.0: 23 pantheon agents · 22-key sanctuary · imperator quests · deepseek flash × hermes agent byok → https://zoth-civilization.netlify.app',
-    zothnet: () => 'zothnet: zero-cloud encrypted mesh & 3-hop sphinx mixnet → https://zothnet.nullai.tech',
+    zothnet: () => 'zothnet: zero-cloud encrypted mesh & 3-hop sphinx mixnet → https://zoth.tech/net',
     hermes: () => 'hermes-zoth: nous hermes multi-agent orchestrator & plugin → https://github.com/1nc0gn30/hermes-zoth',
     nullai: () => 'nullai platform → https://nullai.tech · everything free.',
     repos: () => 'https://github.com/1nc0gn30 · https://github.com/NullAITech',
